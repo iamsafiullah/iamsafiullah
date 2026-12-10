@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Safi Ullah
 
-<!--
-**iamsafiullah/iamsafiullah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**SEO, GEO & AEO Specialist · Digital Marketing · Web Developer** — Abu Dhabi & Dubai, UAE
 
-Here are some ideas to get you started:
+I help UAE businesses win more leads from Google: local and technical SEO, AI-search optimization (GEO/AEO), Google Ads and Meta Ads, and fast websites that convert.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- **SEO** — local SEO, technical audits, Google Business Profile optimization
+- **GEO / AEO** — getting businesses cited by AI search (ChatGPT, Gemini, AI Overviews)
+- **Paid Ads** — Google Ads and Meta Ads management
+- **Web Development** — WordPress, Shopify, and custom sites
+
+## Find me
+
+- Portfolio: [iamsafiullah.github.io/portfolio](https://iamsafiullah.github.io/portfolio/)
+- Blog (SEO guides for UAE businesses): [iamsafiullah.github.io/portfolio/blog](https://iamsafiullah.github.io/portfolio/blog/)
+- LinkedIn: [safi-ullah-wpdeveloper](https://www.linkedin.com/in/safi-ullah-wpdeveloper/)
+- DEV: [dev.to/iamsafiullah](https://dev.to/iamsafiullah)
+- WhatsApp: [+971 56 222 1544](https://wa.me/971562221544)
